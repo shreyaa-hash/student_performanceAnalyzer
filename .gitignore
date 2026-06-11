@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Data and Plots
+uploaded_scores.csv
+plots/
+
+# Streamlit config
+.streamlit/
