@@ -1,5 +1,7 @@
 # Student Performance Analyzer
 
+<p align="center"><strong>🧪 Local Project — no public demo currently configured</strong> &nbsp;•&nbsp; <a href="https://github.com/shreyaa-hash/student_performanceAnalyzer"><strong>💻 Source Code</strong></a></p>
+
 An interactive data-analysis project that processes student marks, cleans missing values, calculates subject-wise statistics, and presents insights through both a command-line interface and a Streamlit dashboard.
 
 ## Features
